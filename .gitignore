@@ -1,0 +1,32 @@
+# ---- data (huge; not source) ----
+datasets/
+*.csv
+
+# ---- generated outputs ----
+sph_net/outputs/
+backtester/outputs/
+backtester/outputs_*/
+backtester/models/
+*.png
+sph_extracted.txt
+
+# ---- large reference docs ----
+*.pdf
+
+# ---- python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# ---- editor / OS / tooling ----
+.claude/
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
